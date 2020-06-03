@@ -64,7 +64,7 @@
 		Shouldnt be used by itself.
 		Could potentinally be used for custom servers. But if used it will not work with any other classes.
 
-Client -- derived from NetObject, see NetObject
+## Client -- derived from NetObject, see NetObject
 	Methods
 		void Drop() Override from Instance, calls Drop(string reason) and gives the receiving client the reason "Your connection has been dropped."
 		void Drop(string reason) Kicks the client out and gives them reason.
