@@ -6,7 +6,8 @@ DataModel is a [Instance](https://github.com/ryelow90210/dreamscape/wiki/The-Lua
 
 # Functions Dreamhost Calls on Events (must be implemented in your lua)
 
-```peerhandle(NetRequest request) -- Handling a peer.
+```lua
+peerhandle(NetRequest request) -- Handling a peer.
 
 peerdisconnect(NetPeer peer, DisconnectInfo info, Player player) -- When a peer disconnects
 
