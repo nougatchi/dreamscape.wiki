@@ -7,9 +7,13 @@ DataModel is a [Instance](https://github.com/ryelow90210/dreamscape/wiki/The-Lua
 # Functions Dreamhost Calls on Events (must be implemented in your lua)
 
 `peerhandle(NetRequest request) -- Handling a peer.
+
 peerdisconnect(NetPeer peer, DisconnectInfo info, Player player) -- When a peer disconnects
+
 peerconnect(NetPeer peer) -- When a peer connects after being handled by peerhandle()
+
 act(string action, NetPeer peer, Player player) -- When a player clicks Act, the text in the textbox will be sent.
+
 getinfo() -- Only really needed if the info server is running, returns a string with all HTML info`
 # Taken from doc.txt, rewriting would be appreciated
 
