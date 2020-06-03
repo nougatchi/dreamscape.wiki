@@ -1,3 +1,7 @@
+Lua in Dreamhost is handled via the dependency "NLua".
+
+All instances in Dreamhost are created by calling a respective function in their own Factory. For example, to create a [Player](https://github.com/ryelow90210/dreamscape/wiki/The-Lua-Subsystem#player----derived-from-client-see-client) you would need to call [CharacterFactory](https://github.com/ryelow90210/dreamscape/wiki/The-Lua-Subsystem#characterfactory----derived-from-factory-see-factory)'s NewPlayer(string name, NetPeer peer). The [CharacterFactory](https://github.com/ryelow90210/dreamscape/wiki/The-Lua-Subsystem#characterfactory----derived-from-factory-see-factory) is located in DataModel.[Factories](https://github.com/ryelow90210/dreamscape/wiki/The-Lua-Subsystem#factory----derived-from-instance-see-instance).[CharacterFactory](https://github.com/ryelow90210/dreamscape/wiki/The-Lua-Subsystem#characterfactory----derived-from-factory-see-factory)
+
 # Taken from doc.txt, rewriting would be appreciated
 
 ## Instance
